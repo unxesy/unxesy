@@ -20,17 +20,13 @@
 <table>
   <tr>
     <td width="58%" valign="middle">
-
-<pre>
-unxesy@github
+      <pre>unxesy@github
 
 whoami      software builder
 does        code · tools · experiments
 localizes   games → Brazilian Portuguese
 likes       taking things apart to understand them
-motto       "there was probably an easier way."
-</pre>
-
+motto       "there was probably an easier way."</pre>
     </td>
     <td width="42%" align="center" valign="middle">
       <img src="./assets/yuna/about.png" width="310" alt="Yuna">
@@ -49,22 +45,14 @@ motto       "there was probably an easier way."
 <table>
   <tr>
     <td width="50%" valign="top">
-
-### software
-
-I build programs, tools and experiments.
-
-I like automating repetitive things, exploring how systems work and occasionally choosing the unnecessarily difficult solution because it looked more interesting.
-
+      <h3>software</h3>
+      <p>I build programs, tools and experiments.</p>
+      <p>I like automating repetitive things, exploring how systems work and occasionally choosing the unnecessarily difficult solution because it looked more interesting.</p>
     </td>
     <td width="50%" valign="top">
-
-### localization
-
-I localize games into **Brazilian Portuguese**.
-
-Translation, adaptation, terminology, text extraction, integration and in-game revision — with the goal of making the result feel natural rather than merely translated.
-
+      <h3>localization</h3>
+      <p>I localize games into <b>Brazilian Portuguese</b>.</p>
+      <p>Translation, adaptation, terminology, text extraction, integration and in-game revision — with the goal of making the result feel natural rather than merely translated.</p>
     </td>
   </tr>
 </table>
@@ -106,8 +94,6 @@ Translation, adaptation, terminology, text extraction, integration and in-game r
 
 <details>
   <summary>秘密</summary>
-
   <br>
-
   there was, in fact, an easier way.
 </details>
