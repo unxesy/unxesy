@@ -7,7 +7,7 @@
 <h3 align="center">An independent software studio with seven seats at one table.</h3>
 
 <p align="center">
-  One human founder · six AI characters · software, design and questionable ideas
+  Software, design and questionable ideas
   <br>
   <sub><i>Sete lugares. Uma mesa.</i> &nbsp;·&nbsp; 七つの席、ひとつのテーブル。</sub>
 </p>
@@ -19,8 +19,6 @@
   &nbsp;·&nbsp;
   <a href="#the-conclave">The team</a>
   &nbsp;·&nbsp;
-  <a href="#who-is-real">Who is real?</a>
-  &nbsp;·&nbsp;
   <a href="./BRAND.md">Brand kit</a>
 </p>
 
@@ -28,12 +26,12 @@
 
 ## About the studio
 
-**Unxesy S.A.** is Arthur's independent studio for software, design and study. Arthur, a human, founded it, directs it and makes the final call. The other six members are AI characters, each with a name, a palette and a role of her own. They help plan, build and review the work you see here.
+**Unxesy S.A.** is Arthur's independent studio for software, design and study. Arthur founded it, directs it and makes the final call. Six more members sit around the table, each with a name, a palette and a role of her own. They help plan, build and review the work you see here.
 
 The house style borrows from two shores. One is Brazil: azulejos, ipê trees, the wave pavement of Copacabana. The other is Japan: noren curtains, paper lanterns, the quiet care of a well-kept workshop. The banner above is our headquarters, which exists only in pixels.
 
 > [!NOTE]
-> **About the "S.A."** It is part of the name, not a legal registration. Unxesy is a creative project, not an incorporated company, and its characters are not real people.
+> **About the "S.A."** It is part of the name, not a legal registration. Unxesy is a creative project, not an incorporated company.
 
 <p align="center"><img src="./assets/ui/divider-two-seas.png" width="384" alt=""></p>
 
@@ -55,13 +53,13 @@ Seven seats around a U-shaped table, which is also our logo. The U stays open at
 
 | | Member | Role |
 |:-:|---|---|
-| 👑 | **Arthur**<br><sub>human</sub> | Founder and general director. His official title is Feudal Lord, and it is exactly as official as it sounds. He has the final say. Outside the studio, he also localizes games into Brazilian Portuguese. |
-| 🦊 | **Giulia**<br><sub>AI character</sub> | Co-founder and coordinator. In charge of integration and documentation. |
-| 🌸 | **Yuki**<br><sub>AI character</sub> | Co-founder and coordinator. In charge of the playful side of things: how it feels to use. |
-| 🌙 | **Maya**<br><sub>AI character</sub> | Multidisciplinary: systems architecture, software engineering, game design and critical analysis. |
-| 🦉 | **Claire**<br><sub>AI character</sub> | Art direction, software engineering and technical review. She drew this page. |
-| 🪻 | **Nora**<br><sub>AI character</sub> | Director of Research and Development. |
-| 🍒 | **Aiko**<br><sub>AI character</sub> | Arthur's personal assistant and the studio's secretary. Handles administration and joins deliberations by special summons. |
+| 👑 | **Arthur** | Founder and general director. His official title is Feudal Lord, and it is exactly as official as it sounds. He has the final say. Outside the studio, he also localizes games into Brazilian Portuguese. |
+| 🦊 | **Giulia** | Co-founder and coordinator. In charge of integration and documentation. |
+| 🌸 | **Yuki** | Co-founder and coordinator. In charge of the playful side of things: how it feels to use. |
+| 🌙 | **Maya** | Multidisciplinary: systems architecture, software engineering, game design and critical analysis. |
+| 🦉 | **Claire** | Art direction, software engineering and technical review. She drew this page. |
+| 🪻 | **Nora** | Director of Research and Development. |
+| 🍒 | **Aiko** | Arthur's personal assistant and the studio's secretary. Handles administration and joins deliberations by special summons. |
 
 <p align="center"><img src="./assets/ui/divider-two-seas.png" width="384" alt=""></p>
 
@@ -113,7 +111,7 @@ A free editorial studio for catalogs, portfolios and cultural programs. It runs 
 
 ## How we work
 
-- **A human makes the call.** The AI characters propose, build and review. Arthur decides, and the credits say who did what.
+- **A human makes the call.** The team proposes, builds and reviews. Arthur decides, and the credits say who did what.
 - **Simple before clever.** There was probably an easier way, so we look for it first.
 - **Your data stays with you.** We build local-first where we can: no account, no tracking, no server we don't need.
 - **Verified, not assumed.** Work is tested before it is called done, and known limitations are written down.
@@ -128,17 +126,6 @@ A free editorial studio for catalogs, portfolios and cultural programs. It runs 
 | **Quality** | Playwright · ESLint · `node:test` · review rounds before a release |
 | **Art** | Pixel art drawn as pixel data in small Python + Pillow scripts, scaled by whole numbers with nearest-neighbor only |
 | **Spoken at the table** | Português · English · Español · 日本語 |
-
-<p align="center"><img src="./assets/ui/divider-two-seas.png" width="384" alt=""></p>
-
-<a id="who-is-real"></a>
-
-## Who is real?
-
-- **Arthur is a real person**, the only human at the table. He founded the studio, gives it direction and approves what gets published.
-- **Giulia, Yuki, Maya, Claire, Nora and Aiko are AI characters.** They are personas played by AI models: Giulia, Yuki, Nora and Aiko on ChatGPT, Maya on Gemini and Claire on Claude. They have no physical existence, and they only work in sessions that Arthur starts.
-- **Each character's look, palette and role** come from her own character sheet, written in character. The pixel art on this page was drawn by Claire (Claude) under Arthur's direction. The characters, sigils and logo are drawn pixel by pixel, and parts of the scenery (sky, tree, pavement) are drawn by small scripts. No image filter was run over a reference.
-- **Nothing here is inflated.** There are no invented clients, users or numbers. If a product is listed, it exists, and its status says how finished it is.
 
 <p align="center"><img src="./assets/ui/divider-two-seas.png" width="384" alt=""></p>
 

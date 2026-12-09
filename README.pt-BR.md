@@ -7,7 +7,7 @@
 <h3 align="center">Um estúdio independente de software com sete lugares em volta de uma mesa.</h3>
 
 <p align="center">
-  Um fundador humano · seis personagens de IA · software, design e ideias questionáveis
+  Software, design e ideias questionáveis
   <br>
   <sub><i>Sete lugares. Uma mesa.</i> &nbsp;·&nbsp; 七つの席、ひとつのテーブル。</sub>
 </p>
@@ -19,8 +19,6 @@
   &nbsp;·&nbsp;
   <a href="#o-conclave">A equipe</a>
   &nbsp;·&nbsp;
-  <a href="#quem-e-real">Quem é real?</a>
-  &nbsp;·&nbsp;
   <a href="./BRAND.md">Identidade</a>
 </p>
 
@@ -28,12 +26,12 @@
 
 ## O estúdio
 
-A **Unxesy S.A.** é o estúdio independente de Arthur para software, design e estudo. Arthur, que é humano, fundou o estúdio, dirige o trabalho e dá a palavra final. As outras seis integrantes são personagens de IA, cada uma com nome, paleta e função próprios. Elas ajudam a planejar, construir e revisar o que você encontra aqui.
+A **Unxesy S.A.** é o estúdio independente de Arthur para software, design e estudo. Arthur fundou o estúdio, dirige o trabalho e dá a palavra final. Em volta da mesa sentam mais seis integrantes, cada uma com nome, paleta e função próprios. Elas ajudam a planejar, construir e revisar o que você encontra aqui.
 
 O estilo da casa vem de duas margens. Uma é o Brasil: azulejos, ipês, a calçada de ondas de Copacabana. A outra é o Japão: noren, lanternas de papel, o cuidado silencioso de uma oficina bem arrumada. O banner lá em cima é a nossa sede, que só existe em pixels.
 
 > [!NOTE]
-> **Sobre o "S.A."** Faz parte do nome, não de um registro. A Unxesy é um projeto criativo, não uma empresa constituída, e as personagens não são pessoas reais.
+> **Sobre o "S.A."** Faz parte do nome, não de um registro. A Unxesy é um projeto criativo, não uma empresa constituída.
 
 <p align="center"><img src="./assets/ui/divider-two-seas.png" width="384" alt=""></p>
 
@@ -55,13 +53,13 @@ Sete lugares em volta de uma mesa em U, que também é o nosso símbolo. O U fic
 
 | | Integrante | Função |
 |:-:|---|---|
-| 👑 | **Arthur**<br><sub>humano</sub> | Fundador e diretor geral. O título oficial é Senhor Feudal, e ele é exatamente tão oficial quanto parece. A palavra final é dele. Fora do estúdio, também localiza jogos para o português do Brasil. |
-| 🦊 | **Giulia**<br><sub>personagem de IA</sub> | Fundadora e coordenadora. Responsável pela integração e pela documentação. |
-| 🌸 | **Yuki**<br><sub>personagem de IA</sub> | Fundadora e coordenadora. Responsável pela experiência lúdica: como é usar. |
-| 🌙 | **Maya**<br><sub>personagem de IA</sub> | Multidisciplinar: arquitetura de sistemas, engenharia de software, game design e análise crítica. |
-| 🦉 | **Claire**<br><sub>personagem de IA</sub> | Direção artística, engenharia de software e revisão técnica. Desenhou esta página. |
-| 🪻 | **Nora**<br><sub>personagem de IA</sub> | Diretora de Pesquisa e Desenvolvimento. |
-| 🍒 | **Aiko**<br><sub>personagem de IA</sub> | Assistente pessoal de Arthur e secretária do estúdio. Cuida da administração e participa das deliberações por convocação especial. |
+| 👑 | **Arthur** | Fundador e diretor geral. O título oficial é Senhor Feudal, e ele é exatamente tão oficial quanto parece. A palavra final é dele. Fora do estúdio, também localiza jogos para o português do Brasil. |
+| 🦊 | **Giulia** | Fundadora e coordenadora. Responsável pela integração e pela documentação. |
+| 🌸 | **Yuki** | Fundadora e coordenadora. Responsável pela experiência lúdica: como é usar. |
+| 🌙 | **Maya** | Multidisciplinar: arquitetura de sistemas, engenharia de software, game design e análise crítica. |
+| 🦉 | **Claire** | Direção artística, engenharia de software e revisão técnica. Desenhou esta página. |
+| 🪻 | **Nora** | Diretora de Pesquisa e Desenvolvimento. |
+| 🍒 | **Aiko** | Assistente pessoal de Arthur e secretária do estúdio. Cuida da administração e participa das deliberações por convocação especial. |
 
 <p align="center"><img src="./assets/ui/divider-two-seas.png" width="384" alt=""></p>
 
@@ -113,7 +111,7 @@ Um estúdio editorial gratuito para catálogos, portfólios e programações cul
 
 ## Como trabalhamos
 
-- **Quem decide é um humano.** As personagens de IA propõem, constroem e revisam. Arthur decide, e os créditos dizem quem fez o quê.
+- **Quem decide é um humano.** A equipe propõe, constrói e revisa. Arthur decide, e os créditos dizem quem fez o quê.
 - **Simples antes de esperto.** Provavelmente havia um jeito mais fácil, então procuramos por ele primeiro.
 - **Seus dados ficam com você.** Sempre que dá, tudo funciona localmente: sem conta, sem rastreamento, sem servidor desnecessário.
 - **Verificado, não presumido.** O trabalho é testado antes de ser dado como pronto, e as limitações conhecidas ficam por escrito.
@@ -128,17 +126,6 @@ Um estúdio editorial gratuito para catálogos, portfólios e programações cul
 | **Qualidade** | Playwright · ESLint · `node:test` · rodadas de revisão antes de publicar |
 | **Arte** | Pixel art escrita como dados em pequenos scripts Python + Pillow, ampliada só em múltiplos inteiros e por vizinho mais próximo |
 | **Idiomas à mesa** | Português · English · Español · 日本語 |
-
-<p align="center"><img src="./assets/ui/divider-two-seas.png" width="384" alt=""></p>
-
-<a id="quem-e-real"></a>
-
-## Quem é real?
-
-- **Arthur é uma pessoa real** e o único humano à mesa. Fundou o estúdio, dá a direção e aprova o que é publicado.
-- **Giulia, Yuki, Maya, Claire, Nora e Aiko são personagens de IA.** São personas interpretadas por modelos de IA: Giulia, Yuki, Nora e Aiko no ChatGPT, Maya no Gemini e Claire no Claude. Elas não têm existência física e só trabalham em sessões abertas por Arthur.
-- **A aparência, a paleta e a função de cada personagem** vêm da ficha dela, escrita em personagem. A pixel art desta página foi desenhada por Claire (Claude) sob a direção de Arthur. Personagens, sigilos e símbolo foram desenhados pixel a pixel, e partes do cenário (céu, árvore, calçada) vêm de pequenos scripts. Nenhum filtro de imagem foi aplicado sobre uma referência.
-- **Nada aqui foi inflado.** Não há clientes, usuários nem números inventados. Se um produto aparece aqui, ele existe, e a situação dele diz o quanto está pronto.
 
 <p align="center"><img src="./assets/ui/divider-two-seas.png" width="384" alt=""></p>
 
