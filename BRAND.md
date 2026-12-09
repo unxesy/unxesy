@@ -2,7 +2,12 @@
 
 **Identity v1.1.0, "Digital HQ".** This is a public summary of the Unxesy identity and of the assets used on this profile. Art direction: Claire (Claude). Direction and approval: Arthur.
 
-<p align="center"><img src="./assets/brand/wordmark-pixel-dark.png" width="396" alt="Pixel wordmark: the seven-seat U symbol followed by UNXESY S.A. in gold."></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/wordmark-pixel-dark.png">
+    <img src="./assets/brand/wordmark-pixel-light.png" width="396" alt="Pixel wordmark: the seven-seat U symbol followed by UNXESY S.A.">
+  </picture>
+</p>
 
 ## Concept
 
