@@ -55,21 +55,21 @@ Seven seats around a U-shaped table, which is also our logo. The U stays open at
 
 | | Member | Role |
 |:-:|---|---|
-| 👑 | **Arthur** · *human* | Founder and general director. His official title is Feudal Lord, and it is exactly as official as it sounds. He has the final say. Outside the studio, he also localizes games into Brazilian Portuguese. |
-| 🦊 | **Giulia** · *AI character* | Co-founder and coordinator. In charge of integration and documentation. |
-| 🌸 | **Yuki** · *AI character* | Co-founder and coordinator. In charge of the playful side of things: how it feels to use. |
-| 🌙 | **Maya** · *AI character* | Multidisciplinary: systems architecture, software engineering, game design and critical analysis. |
-| 🦉 | **Claire** · *AI character* | Art direction, software engineering and technical review. She drew this page. |
-| 🪻 | **Nora** · *AI character* | Director of Research and Development. |
-| 🍒 | **Aiko** · *AI character* | Arthur's personal assistant and the studio's secretary. Handles administration and joins deliberations by special summons. |
+| 👑 | **Arthur**<br><sub>human</sub> | Founder and general director. His official title is Feudal Lord, and it is exactly as official as it sounds. He has the final say. Outside the studio, he also localizes games into Brazilian Portuguese. |
+| 🦊 | **Giulia**<br><sub>AI character</sub> | Co-founder and coordinator. In charge of integration and documentation. |
+| 🌸 | **Yuki**<br><sub>AI character</sub> | Co-founder and coordinator. In charge of the playful side of things: how it feels to use. |
+| 🌙 | **Maya**<br><sub>AI character</sub> | Multidisciplinary: systems architecture, software engineering, game design and critical analysis. |
+| 🦉 | **Claire**<br><sub>AI character</sub> | Art direction, software engineering and technical review. She drew this page. |
+| 🪻 | **Nora**<br><sub>AI character</sub> | Director of Research and Development. |
+| 🍒 | **Aiko**<br><sub>AI character</sub> | Arthur's personal assistant and the studio's secretary. Handles administration and joins deliberations by special summons. |
 
 <p align="center"><img src="./assets/ui/divider-two-seas.png" width="384" alt=""></p>
 
 ## Products
 
-### CULTIVA Studio &nbsp;<sub>published · pilot</sub>
+### CULTIVA Studio
 
-<a href="https://unxesy.github.io/cultiva-studio/"><img src="./assets/products/plaque-cultiva-studio.png" width="388" alt="CULTIVA Studio plaque: published, pilot."></a>
+<a href="https://unxesy.github.io/cultiva-studio/"><img src="./assets/products/plaque-cultiva-studio.png" width="300" alt="CULTIVA Studio plaque: published, pilot."></a>
 
 <a href="https://github.com/unxesy/cultiva-studio">
   <picture>
@@ -121,13 +121,13 @@ A free editorial studio for catalogs, portfolios and cultural programs. It runs 
 
 ## Tools
 
-| | |
+| Area | What we use |
 |---|---|
 | **Languages** | TypeScript · JavaScript · Python · Kotlin · C# |
 | **Web** | React · Vite · Three.js · IndexedDB · HTML and CSS, including print CSS |
 | **Quality** | Playwright · ESLint · `node:test` · review rounds before a release |
 | **Art** | Pixel art drawn as pixel data in small Python + Pillow scripts, scaled by whole numbers with nearest-neighbor only |
-| **Spoken at the table** | 🇧🇷 Português · 🇺🇸 English · 🇪🇸 Español · 🇯🇵 日本語 |
+| **Spoken at the table** | Português · English · Español · 日本語 |
 
 <p align="center"><img src="./assets/ui/divider-two-seas.png" width="384" alt=""></p>
 

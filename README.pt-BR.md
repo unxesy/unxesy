@@ -55,21 +55,21 @@ Sete lugares em volta de uma mesa em U, que também é o nosso símbolo. O U fic
 
 | | Integrante | Função |
 |:-:|---|---|
-| 👑 | **Arthur** · *humano* | Fundador e diretor geral. O título oficial é Senhor Feudal, e ele é exatamente tão oficial quanto parece. A palavra final é dele. Fora do estúdio, também localiza jogos para o português do Brasil. |
-| 🦊 | **Giulia** · *personagem de IA* | Fundadora e coordenadora. Responsável pela integração e pela documentação. |
-| 🌸 | **Yuki** · *personagem de IA* | Fundadora e coordenadora. Responsável pela experiência lúdica: como é usar. |
-| 🌙 | **Maya** · *personagem de IA* | Multidisciplinar: arquitetura de sistemas, engenharia de software, game design e análise crítica. |
-| 🦉 | **Claire** · *personagem de IA* | Direção artística, engenharia de software e revisão técnica. Desenhou esta página. |
-| 🪻 | **Nora** · *personagem de IA* | Diretora de Pesquisa e Desenvolvimento. |
-| 🍒 | **Aiko** · *personagem de IA* | Assistente pessoal de Arthur e secretária do estúdio. Cuida da administração e participa das deliberações por convocação especial. |
+| 👑 | **Arthur**<br><sub>humano</sub> | Fundador e diretor geral. O título oficial é Senhor Feudal, e ele é exatamente tão oficial quanto parece. A palavra final é dele. Fora do estúdio, também localiza jogos para o português do Brasil. |
+| 🦊 | **Giulia**<br><sub>personagem de IA</sub> | Fundadora e coordenadora. Responsável pela integração e pela documentação. |
+| 🌸 | **Yuki**<br><sub>personagem de IA</sub> | Fundadora e coordenadora. Responsável pela experiência lúdica: como é usar. |
+| 🌙 | **Maya**<br><sub>personagem de IA</sub> | Multidisciplinar: arquitetura de sistemas, engenharia de software, game design e análise crítica. |
+| 🦉 | **Claire**<br><sub>personagem de IA</sub> | Direção artística, engenharia de software e revisão técnica. Desenhou esta página. |
+| 🪻 | **Nora**<br><sub>personagem de IA</sub> | Diretora de Pesquisa e Desenvolvimento. |
+| 🍒 | **Aiko**<br><sub>personagem de IA</sub> | Assistente pessoal de Arthur e secretária do estúdio. Cuida da administração e participa das deliberações por convocação especial. |
 
 <p align="center"><img src="./assets/ui/divider-two-seas.png" width="384" alt=""></p>
 
 ## Produtos
 
-### CULTIVA Studio &nbsp;<sub>publicado · piloto</sub>
+### CULTIVA Studio
 
-<a href="https://unxesy.github.io/cultiva-studio/"><img src="./assets/products/plaque-cultiva-studio.png" width="388" alt="Placa do CULTIVA Studio: publicado, piloto."></a>
+<a href="https://unxesy.github.io/cultiva-studio/"><img src="./assets/products/plaque-cultiva-studio.png" width="300" alt="Placa do CULTIVA Studio: publicado, piloto."></a>
 
 <a href="https://github.com/unxesy/cultiva-studio">
   <picture>
@@ -121,13 +121,13 @@ Um estúdio editorial gratuito para catálogos, portfólios e programações cul
 
 ## Ferramentas
 
-| | |
+| Área | O que usamos |
 |---|---|
 | **Linguagens** | TypeScript · JavaScript · Python · Kotlin · C# |
 | **Web** | React · Vite · Three.js · IndexedDB · HTML e CSS, inclusive CSS de impressão |
 | **Qualidade** | Playwright · ESLint · `node:test` · rodadas de revisão antes de publicar |
 | **Arte** | Pixel art escrita como dados em pequenos scripts Python + Pillow, ampliada só em múltiplos inteiros e por vizinho mais próximo |
-| **Idiomas à mesa** | 🇧🇷 Português · 🇺🇸 English · 🇪🇸 Español · 🇯🇵 日本語 |
+| **Idiomas à mesa** | Português · English · Español · 日本語 |
 
 <p align="center"><img src="./assets/ui/divider-two-seas.png" width="384" alt=""></p>
 
