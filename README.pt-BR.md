@@ -111,7 +111,7 @@ Um estúdio editorial gratuito para catálogos, portfólios e programações cul
 
 ## Como trabalhamos
 
-- **Quem decide é um humano.** A equipe propõe, constrói e revisa. Arthur decide, e os créditos dizem quem fez o quê.
+- **Uma pessoa dá a palavra final.** A equipe propõe, constrói e revisa. Arthur decide, e os créditos dizem quem fez o quê.
 - **Simples antes de esperto.** Provavelmente havia um jeito mais fácil, então procuramos por ele primeiro.
 - **Seus dados ficam com você.** Sempre que dá, tudo funciona localmente: sem conta, sem rastreamento, sem servidor desnecessário.
 - **Verificado, não presumido.** O trabalho é testado antes de ser dado como pronto, e as limitações conhecidas ficam por escrito.

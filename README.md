@@ -111,7 +111,7 @@ A free editorial studio for catalogs, portfolios and cultural programs. It runs 
 
 ## How we work
 
-- **A human makes the call.** The team proposes, builds and reviews. Arthur decides, and the credits say who did what.
+- **One person makes the call.** The team proposes, builds and reviews. Arthur decides, and the credits say who did what.
 - **Simple before clever.** There was probably an easier way, so we look for it first.
 - **Your data stays with you.** We build local-first where we can: no account, no tracking, no server we don't need.
 - **Verified, not assumed.** Work is tested before it is called done, and known limitations are written down.
